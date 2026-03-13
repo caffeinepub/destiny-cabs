@@ -1,0 +1,103 @@
+@import url("https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap");
+
+@font-face {
+  font-family: "Playfair Display";
+  src: url("/assets/fonts/PlayfairDisplay.woff2") format("woff2");
+  font-weight: 400 800;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Plus Jakarta Sans";
+  src: url("/assets/fonts/PlusJakartaSans.woff2") format("woff2");
+  font-weight: 300 700;
+  font-display: swap;
+}
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0.97 0.005 80;
+    --foreground: 0.18 0.02 265;
+
+    --card: 1 0 0;
+    --card-foreground: 0.18 0.02 265;
+
+    --popover: 1 0 0;
+    --popover-foreground: 0.18 0.02 265;
+
+    --primary: 0.32 0.08 265;
+    --primary-foreground: 0.99 0 0;
+
+    --secondary: 0.94 0.015 80;
+    --secondary-foreground: 0.32 0.08 265;
+
+    --muted: 0.94 0.01 80;
+    --muted-foreground: 0.52 0.03 265;
+
+    --accent: 0.62 0.18 42;
+    --accent-foreground: 0.99 0 0;
+
+    --destructive: 0.55 0.22 27;
+    --destructive-foreground: 0.99 0 0;
+
+    --border: 0.88 0.015 80;
+    --input: 0.88 0.015 80;
+    --ring: 0.32 0.08 265;
+
+    --radius: 0.5rem;
+
+    --chart-1: 0.62 0.18 42;
+    --chart-2: 0.32 0.08 265;
+    --chart-3: 0.55 0.14 170;
+    --chart-4: 0.48 0.12 310;
+    --chart-5: 0.62 0.18 80;
+
+    --sidebar: 0.97 0.005 80;
+    --sidebar-foreground: 0.18 0.02 265;
+    --sidebar-primary: 0.32 0.08 265;
+    --sidebar-primary-foreground: 0.99 0 0;
+    --sidebar-accent: 0.94 0.015 80;
+    --sidebar-accent-foreground: 0.32 0.08 265;
+    --sidebar-border: 0.88 0.015 80;
+    --sidebar-ring: 0.32 0.08 265;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-body;
+  }
+
+  h1,
+  h2,
+  h3 {
+    @apply font-display;
+  }
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  .print-only {
+    display: block !important;
+  }
+  body {
+    background: white !important;
+    color: black !important;
+  }
+  .print-area {
+    padding: 20px;
+    font-size: 12pt;
+  }
+}
+
+.print-only {
+  display: none;
+}
